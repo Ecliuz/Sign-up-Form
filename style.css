@@ -1,0 +1,18 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.layout {
+    display: flex;
+}
+
+.left {
+    background-image: url(/alexander-lunyov-Pb-nCOa8U40-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 40vw;
+    height: vh;
+    height: 100vh;
+}

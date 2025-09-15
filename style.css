@@ -9,10 +9,21 @@
 }
 
 .left {
+    display: flex;
     background-image: url(/alexander-lunyov-Pb-nCOa8U40-unsplash.jpg);
     background-size: cover;
     background-position: center;
+    align-items: center;
     width: 40vw;
-    height: vh;
     height: 100vh;
+}
+
+.container {
+    background-color: antiquewhite;
+    width: 100vw;
+}
+
+.logo {
+    text-align: center;
+    color: white;
 }
